@@ -1,0 +1,58 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>NQNHudBar</AssemblyName>
+    <RootNamespace>JakeIndicators</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Optimize>true</Optimize>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <NoWarn>CA1416</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="NQNHudBar.cs" />
+    <Compile Include="HudLogic.cs" />
+    <Compile Include="HudDiscipline.cs" />
+    <Compile Include="HudProfitLock.cs" />
+    <Compile Include="HudTrail.cs" />
+    <Compile Include="HudFeed.cs" />
+    <Compile Include="HudTicker.cs" />
+    <Compile Include="HudRiskTab.cs" />
+    <Compile Include="HudFirmRules.cs" />
+    <Compile Include="HudRoll.cs" />
+    <Compile Include="HudTickerMore.cs" />
+    <Compile Include="HudExtras.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="ATAS.Indicators">
+      <HintPath>/Applications/ATAS X.app/Contents/MonoBundle/ATAS.Indicators.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ATAS.DataFeedsCore">
+      <HintPath>/Applications/ATAS X.app/Contents/MonoBundle/ATAS.DataFeedsCore.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="OFT.Rendering">
+      <HintPath>/Applications/ATAS X.app/Contents/MonoBundle/OFT.Rendering.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="OFT.Attributes">
+      <HintPath>/Applications/ATAS X.app/Contents/MonoBundle/OFT.Attributes.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Utils.Common">
+      <HintPath>/Applications/ATAS X.app/Contents/MonoBundle/Utils.Common.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Avalonia.Base">
+      <HintPath>/Applications/ATAS X.app/Contents/MonoBundle/Avalonia.Base.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="System.Drawing.Common">
+      <HintPath>/Applications/ATAS X.app/Contents/MonoBundle/System.Drawing.Common.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
